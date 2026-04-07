@@ -15,15 +15,29 @@ body {
     color: var(--lila);
 }
 
+div[id] {
+    scroll-margin-top: 50px;
+}
+
 nav {
     background-color: var(--morado-v2);
 }
+
+.nav-link {
+    border: 2px solid transparent;
+}
+
+.nav-link.active {
+    border-color: var(--bs-danger-border-subtle);
+}
+
 .btn, .icon {
     color: var(--lila);
     text-decoration: none;
 }
 
 .acerca-mi, .skills {
+    min-height: 80vh;
     background-color: var(--morado-v2);
 }
 .text-justify {
