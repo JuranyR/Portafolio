@@ -1,0 +1,63 @@
+*{
+    font-family: "JetBrains Mono", monospace;
+    box-sizing: border-box;
+}
+
+:root {
+    --lila: #C9B2E6;
+    --morado-v1: #2C1E35;
+    --morado-v2: #1D152A;
+    --violeta: rgb(227 89 139 / 56%);
+}
+
+body {
+    background-color: var(--morado-v1);
+    color: var(--lila);
+}
+
+nav {
+    background-color: var(--morado-v2);
+}
+.btn, .icon {
+    color: var(--lila);
+    text-decoration: none;
+}
+
+.acerca-mi, .skills {
+    background-color: var(--morado-v2);
+}
+.text-justify {
+    text-align: justify;
+}
+.card-img-top {
+    top: -40px;
+}
+
+.card {
+    background-color: var(--violeta);
+    color: var(--lila);
+    max-width: 300px;
+    box-shadow: 
+    0 0 5px #fff,               
+    0 0 10px #ffb8ff, 
+    0 0 20px #ff00ff, 
+    0 0 40px #ff00ff, 
+    0 0 60px #ff00ff, 
+    0 0 20px #00ffff, 
+    0 0 40px #00ffff, 
+    0 0 60px #00ffff;
+}
+
+
+.skill-card {
+  background: rgba(26, 13, 50, 0.85);
+  transition: 0.3s;
+}
+
+.skill-card.rosa { border-color: #ff00ff; box-shadow: 0 0 15px #ff00ff; }
+.skill-card.azul { border-color: #00ffff; box-shadow: 0 0 15px #00ffff; }
+
+.skill-card:hover {
+  transform: scale(1.05);
+  background: rgba(26, 13, 50, 1);
+}
