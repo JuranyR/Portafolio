@@ -30,35 +30,36 @@
     <div class="container py-5 " id="inicio">
         <div class="row align-items-center">
             <div class="col col-xs pt-3">
-                <h1>Hola, Soy Jurany Adelia Ramírez Pineda</h1>
+                <h1>Hola, Soy <span class="name">Jurany Adelia Ramírez Pineda</span></h1>
                 <h2>Desarrolladora Web</h2>
-                <p>"Siempre aprendiendo, siempre construyendo, siempre innovando."</p>
+                <p class="subtitle">"Siempre aprendiendo, siempre construyendo, siempre innovando."</p>
+                <div class="icons d-flex gap-5 w-50">
+                    <a class="icon d-flex" href="./docs/CV-JURANY-ADELIA-RAMIREZ-PINEDA.pdf">
+                        <i class="bi bi-file-earmark-person"></i> <span class="links px-2">cv</span>
+                    </a>
+                    
+                    <a class="icon d-flex" href="https://www.linkedin.com/in/jurany-adelia-ramirez-pineda/">
+                        <i class="bi bi-linkedin"></i> <span class="links px-2">Linkedin</span>
+                    </a>
+                    <a class="icon d-flex" href="https://github.com/JuranyR">
+                        <i class="bi bi-github"></i> <span class="links px-2">Github</span>
+                    </a>
+                </div>
             </div>
             <div class="col col-xs text-center">
                 <img src="./imagenes/Foto-portafolio.png" alt="img">
             </div>
         </div>
-        <div class="d-flex justify-content-center gap-5 w-50">
-            <a class="icon" href="#">
-                <i class="bi bi-file-earmark-person"></i> cv
-            </a>
-            <a class="icon" href="#">
-                <i class="bi bi-linkedin"></i> Linkedin
-            </a>
-            <a class="icon" href="#">
-                <i class="bi bi-github"></i> Github
-            </a>
-        </div>
+        
     </div>
     <div class="acerca-mi p-5" id="acerca-de-mi">
         <h3 class="text-center pb-5">Acerca de mi</h3>
-        <p class="text-justify">Soy Técnica en Programación de Software y Desarrolladora Full Stack en formación, 
-            con una sólida base en el ecosistema Frontend (React, Node JS, JavaScript, HTML5/CSS3) y 
-            especialización actual en Backend con Java y Spring Boot. Mi perfil profesional destaca por mi capacidad 
-            de análisis y resolución de problemas, habilidades que integro con una fuerte orientación a resultados para 
-            diseñar soluciones web integrales y funcionales. Me motiva aplicar mis competencias técnicas y mi 
-            proactividad para generar un impacto positivo en los objetivos del equipo, aportando soluciones eficientes 
-            en cada proyecto. </p>
+        <p class="text-justify">Soy Técnica en Programación de Software y desarrolladora Full-Stack en formación. Me encanta construir soluciones web completas: diseño interfaces interactivas con React, Node.js y JavaScript, y aseguro el funcionamiento detrás de escena programando en Java y Spring Boot. <br><br>
+
+        Mi filosofía es aprender haciendo. A través de los proyectos de mis estudios y mi experiencia en hackatones, he puesto a prueba mis conocimientos en escenarios reales, creciendo enormemente gracias al intercambio de ideas y el apoyo mutuo con mis compañeros. <br><br>
+
+        Si algo me define, es mi capacidad para analizar problemas y buscar soluciones prácticas. Me gusta trabajar orientada a resultados, aportar ideas desde el primer día y dar el 100% para que los proyectos salgan adelante a tiempo. Busco un equipo con el que pueda seguir creciendo y aportando valor.</p>
+        <button class="btn btn-danger mt-4"><a href="#inicio" class="links">¡Conectemos!</a></button>
     </div>
     <div id="proyectos">
         <h3 class="text-center p-5">Proyectos</h3>
@@ -67,8 +68,25 @@
                 <div class="card">
                     <img src="https://img.freepik.com/vector-gratis/robot-vectorial-graident-ai_78370-4114.jpg" class="card-img-top w-75 my-0 mx-auto rounded-circle position-relative  border border-2 border-danger-subtle" alt="...">
                     <div class="card-body">
-                        <h5 class="card-title text-center pb-3">Card title</h5>
-                        <p class="card-text p-2">This is a longer card with supporting text below as a natural lead-in to additional content. This content is a little bit longer.</p>
+                        <h5 class="card-title text-center pb-3">KIDDO CIRCLE</h5>
+                        <p class="card-text p-2">Plataforma de economía circular que facilita la compra, venta y donación de artículos infantiles, promoviendo el consumo responsable y el apoyo entre familias.</p>
+                        <div class="btns">
+                            <button class="btnCard">Demo</button>
+                            <button class="btnCard">Git Hub</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="card">
+                    <img src="https://img.freepik.com/vector-gratis/robot-vectorial-graident-ai_78370-4114.jpg" class="card-img-top w-75 my-0 mx-auto rounded-circle position-relative  border border-2 border-danger-subtle" alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title text-center pb-3">RUSTIK</h5>
+                        <p class="card-text p-2">Plataforma de reservas de cabañas que agiliza la experiencia del usuario y centraliza la gestión administrativa de alojamientos, usuarios y disponibilidad en un solo lugar.</p>
+                        <div class="btns">
+                            <button class="btnCard">Demo</button>
+                            <button class="btnCard">Git Hub</button>
+                        </div>
                     </div>
                 </div>
             </div>
@@ -78,15 +96,10 @@
                     <div class="card-body">
                         <h5 class="card-title text-center pb-3">Card title</h5>
                         <p class="card-text p-2">This is a longer card with supporting text below as a natural lead-in to additional content. This content is a little bit longer.</p>
-                    </div>
-                </div>
-            </div>
-            <div class="col">
-                <div class="card">
-                    <img src="https://img.freepik.com/vector-gratis/robot-vectorial-graident-ai_78370-4114.jpg" class="card-img-top w-75 my-0 mx-auto rounded-circle position-relative  border border-2 border-danger-subtle" alt="...">
-                    <div class="card-body">
-                        <h5 class="card-title text-center pb-3">Card title</h5>
-                        <p class="card-text p-2">This is a longer card with supporting text below as a natural lead-in to additional content. This content is a little bit longer.</p>
+                        <div class="btns">
+                            <button class="btnCard">Demo</button>
+                            <button class="btnCard">Git Hub</button>
+                        </div>
                     </div>
                 </div>
             </div>

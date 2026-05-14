@@ -27,19 +27,88 @@ nav {
     border: 2px solid transparent;
 }
 
+.nav-link:hover {
+    color: lightcoral;
+}
+
 .nav-link.active {
     border-color: var(--bs-danger-border-subtle);
+    color: lightcoral;
 }
 
 .btn, .icon {
-    color: var(--lila);
+    color: var(--bs-danger-border-subtle);
     text-decoration: none;
 }
 
+.name {
+    color: var(--bs-danger-border-subtle);
+}
+
+h2 {
+  font-weight: 700;
+  color: lightcoral; 
+  border-right: 3px solid #E63946 !important; 
+  white-space: nowrap;
+  overflow: hidden;
+  letter-spacing: 2px;
+  animation: 
+  escribiendo 4.5s steps(14) infinite alternate,
+  parpadeo-cursor 1s step-end infinite;
+}
+
+@keyframes escribiendo {
+  from { width: 0; }
+  to { width: 100%; }
+}
+
+@keyframes parpadeo-cursor {
+  from, to { border-color: transparent; }
+  50% { border-color: #ff8c00; }
+}
+
+.subtitle {
+    font-style: italic;
+    margin-top: 50px;
+}
+
+.icons {
+    padding-top: 40px;
+    font-size: 18px;
+}
+
+.links {
+    color: var(--lila);
+}
+
+.links:hover {
+    color: lightcoral;
+}
+
 .acerca-mi, .skills {
-    min-height: 80vh;
+    min-height: 85vh;
     background-color: var(--morado-v2);
 }
+
+h3 {
+    color: lightcoral;
+}
+
+.btn a {
+    color: var(--lila);
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.btn-danger {
+    display: flex ;
+    justify-self: center;
+}
+
+.btn a:hover {
+    color: var(--morado-v2);
+}
+
 .text-justify {
     text-align: justify;
 }
@@ -62,6 +131,37 @@ nav {
     0 0 60px #00ffff;
 }
 
+.btns {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.btnCard {
+    background-color: transparent;
+    border: 2px solid var(--lila);
+    color: var(--lila);
+    transition: 0.3s;
+    border-radius: 5px;
+    color: var(--morado-v1);
+    font-weight: bold;
+}
+
+.btnCard:hover {
+    background-color: var(--lila);
+    color: var(--morado-v1);
+    border-color: transparent;
+    box-shadow: 0 0 10px var(--lila);
+}
+
+.card-title {
+    color: var(--morado-v2);
+    font-weight: bold;
+}
+
+.card-text {
+    text-align: center;
+}
 
 .skill-card {
   background: rgba(26, 13, 50, 0.85);
