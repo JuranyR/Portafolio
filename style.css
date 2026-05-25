@@ -145,6 +145,8 @@ h3 {
     border-radius: 5px;
     color: var(--morado-v1);
     font-weight: bold;
+    text-decoration: none;
+    padding: 2px 8px;
 }
 
 .btnCard:hover {
@@ -161,6 +163,7 @@ h3 {
 
 .card-text {
     text-align: center;
+    min-height: 250px;
 }
 
 .skill-card {
